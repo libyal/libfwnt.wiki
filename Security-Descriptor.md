@@ -198,7 +198,7 @@ All folder access rights: 0x00000fbf
 | 0x00000002 | SYSTEM_MANDATORY_LABEL_NO_READ_UP | A principal with a lower mandatory level than the object cannot read the object. |
 | 0x00000004 | SYSTEM_MANDATORY_LABEL_NO_EXECUTE_UP | A principal with a lower mandatory level than the object cannot execute the object. |
 
-= External Links =
+# External Links
 * [MSDN: Security Descriptors](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379563(v=vs.85).aspx)
 * [MSDN: Security Identifiers](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379571(v=vs.85).aspx)
 * [SECURITY_DESCRIPTOR structure](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379561(v=vs.85).aspx)
