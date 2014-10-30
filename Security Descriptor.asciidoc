@@ -310,7 +310,7 @@ All folder access rights: 0x00000fbf
 |===
 
 ## External Links
-* [MSDN: Security Descriptors](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379563(v=vs.85).aspx)
-* [MSDN: Security Identifiers](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379571(v=vs.85).aspx)
-* [SECURITY_DESCRIPTOR structure](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379561(v=vs.85).aspx)
+* MSDN: Security Descriptors[http://msdn.microsoft.com/en-us/library/windows/desktop/aa379563(v=vs.85).aspx]
+* MSDN: Security Identifiers[http://msdn.microsoft.com/en-us/library/windows/desktop/aa379571(v=vs.85).aspx]
+* SECURITY_DESCRIPTOR structure[http://msdn.microsoft.com/en-us/library/windows/desktop/aa379561(v=vs.85).aspx]
 
