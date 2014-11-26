@@ -12,14 +12,14 @@ Or directly packaged with different package managers:
 
 # Getting the source
 ## Source package
-To retrieve the source package go to the [downloads](https://googledrive.com/host/0B3fBvzttpiiSRVhHWHUxaDN4c3c/) page and download the file named:
+To retrieve the source package go to the [downloads](https://github.com/libyal/libfwnt/releases) page and download the file named:
 ```
-libfwnt-alpha-<version>.tar.gz
+libfwnt-experimental-<version>.tar.gz
 ```
 
 To extract the source package run:
 ```
-tar xfv libfwnt-alpha-<version>.tar.gz
+tar xfv libfwnt-experimental-<version>.tar.gz
 ```
 
 This will create the source directory:
@@ -32,7 +32,15 @@ libfwnt-<version>
 
 **If you are not developing it is recommended that you download a source package instead.**
 
-To retrieve the source from the git repository make sure to install: git, aclocal, autoconf, automake, autopoint, gettextize, libtoolize and pkg-config.
+To retrieve the source from the git repository make sure to install:
+* git
+* aclocal
+* autoconf
+* automake
+* autopoint or gettextize
+* libtoolize
+* pkg-config
+
 
 To download and prepare the source for building run:
 ```
@@ -254,7 +262,7 @@ mount C:\\MinGW /mingw
 
 To build use:
 ```
-tar xfv libfwnt-alpha-<version>.tar.gz
+tar xfv libfwnt-experimental-<version>.tar.gz
 cd libfwnt-<version>/
 CPPFLAGS=-DWINVER=0x0501 ./configure --prefix=/mingw
 make
@@ -418,7 +426,7 @@ yum install rpm-build []
 
 To build:
 ```
-mv libfwnt-alpha-<version>.tar.gz libfwnt-<version>.tar.gz
+mv libfwnt-experimental-<version>.tar.gz libfwnt-<version>.tar.gz
 rpmbuild -ta libfwnt-<version>.tar.gz
 ```
 

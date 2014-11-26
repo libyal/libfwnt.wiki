@@ -1,10 +1,11 @@
 libfwnt is a library for Windows NT data types.
 
 Project information:
-* Status: alpha
+* Status: experimental
 * Licence: LGPLv3+
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfwnt/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSRVhHWHUxaDN4c3c/)
+* [Downloads](https://github.com/libyal/libfwnt/releases)
+* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSRlR1QkU5Vk43ZWs/)
 
