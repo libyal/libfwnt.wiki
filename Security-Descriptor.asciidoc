@@ -27,9 +27,9 @@ The security descriptor header is 20 bytes of size and consists of:
 Contains an offset relative from the start of the security descriptor header
 | 8 | 4 | | Reference to the group SID +
 Contains an offset relative from the start of the security descriptor header
-| 12 | 4 | | Reference to the DACL +
+| 12 | 4 | | Reference to the SACL +
 Contains an offset relative from the start of the security descriptor header
-| 16 | 4 | | Reference to the SACL +
+| 16 | 4 | | Reference to the DACL +
 Contains an offset relative from the start of the security descriptor header
 |===
 
